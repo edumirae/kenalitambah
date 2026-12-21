@@ -1,32 +1,21 @@
-# Jom Tambah! 🌟
+# Pengembaraan Capy 🐾
 
-Permainan matematik prasekolah untuk belajar operasi tambah dalam lingkungan 10.
+Permainan PWA Bahasa Melayu untuk murid prasekolah mengenal nombor, menulis nombor, mengira gambar dan belajar tambah dalam lingkungan 10.
 
-## Cara bermain
+## Permainan
 
-1. Tekan **Jom Mula!**
-2. Kira objek dalam kedua-dua kumpulan.
-3. Pilih jawapan yang betul. Jawapan betul memberi satu bintang.
-4. Lengkapkan 10 pusingan dan lihat keputusan kamu.
+Peta pengembaraan mempunyai 30 tahap yang dibuka satu demi satu. Aktiviti bermula dengan mengenal dan menulis nombor, menekan gambar satu demi satu untuk mengiranya, mengira gambar tanpa bantuan sentuhan dan melengkapkan turutan nombor. Tahap seterusnya memperkenalkan tambah melalui gambar, pilihan jawapan, pengiraan mental dan jawapan bertulis.
 
-Permainan menyediakan nombor besar, soalan rawak, maklum balas mesra, kesan bunyi yang boleh dimatikan dan paparan responsif untuk telefon serta tablet.
+Setiap tahap memberi bintang dan syiling kali pertama diselesaikan. Kemajuan, lencana dan ganjaran disimpan dalam pelayar. Antara muka direka untuk skrin telefon dan tablet serta menyokong pemasangan PWA dan permainan luar talian selepas lawatan pertama.
 
-## Pasang dan gunakan luar talian
-
-Terbitkan laman melalui HTTPS, contohnya GitHub Pages, kemudian buka pada pelayar yang menyokong PWA. Tekan **Pasang** jika butang itu muncul atau pilih **Add to Home Screen** dalam menu pelayar. Selepas lawatan pertama, fail permainan dicache untuk dimainkan tanpa sambungan internet.
-
-Untuk mencuba di komputer, buka `index.html` atau jalankan:
+## Jalankan secara tempatan
 
 ```sh
 python -m http.server 8000
 ```
 
-Kemudian buka `http://localhost:8000`.
+Buka `http://localhost:8000` dalam pelayar.
 
-## GitHub Pages
+## Terbitkan ke GitHub Pages
 
-1. Cipta repo GitHub dan push semua fail dalam folder ini ke branch `main`.
-2. Dalam **Settings → Pages**, pilih **Deploy from a branch**, branch `main`, folder `/ (root)`, kemudian simpan.
-3. Buka URL Pages yang diberikan. PWA boleh dipasang melalui HTTPS.
-
-Semua pautan aset adalah relatif supaya laman boleh berfungsi dalam repo GitHub Pages yang menggunakan subpath.
+Push fail ke branch `main`, kemudian dalam **Settings → Pages**, pilih **Deploy from a branch**, branch `main` dan folder `/ (root)`. Buka URL HTTPS yang diberikan untuk memasang permainan sebagai PWA.
